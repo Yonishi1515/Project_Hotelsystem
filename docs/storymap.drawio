@@ -1,0 +1,100 @@
+<mxfile host="65bd71144e">
+    <diagram id="33a7GZrv_DoCZBvgCXqO" name="ページ-1">
+        <mxGraphModel dx="1759" dy="659" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="CGJWm8gBEru5xf2_gYIk-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="確認する" vertex="1">
+                    <mxGeometry height="40" width="100" x="275" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="CGJWm8gBEru5xf2_gYIk-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="宿泊状況確認ページを開く" vertex="1">
+                    <mxGeometry height="40" width="100" x="275" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="CGJWm8gBEru5xf2_gYIk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="□HTMLで部屋の表を表示する" vertex="1">
+                    <mxGeometry height="40" width="100" x="275" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="CGJWm8gBEru5xf2_gYIk-4" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=4;strokeColor=#666666;">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="-110" y="220" as="sourcePoint"/>
+                        <mxPoint x="880" y="220" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="部屋をチェックイン状態に変える" vertex="1">
+                    <mxGeometry height="40" width="100" x="170" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="チェックイン状態の部屋だけが色が変わる" vertex="1">
+                    <mxGeometry height="40" width="100" x="515" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="職員" vertex="1">
+                    <mxGeometry height="30" width="50" x="270" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アルバイト" vertex="1">
+                    <mxGeometry height="30" width="50" x="330" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="チェックアウトの確認" vertex="1">
+                    <mxGeometry height="40" width="100" x="515" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="チェックアウト済みの色を変える" vertex="1">
+                    <mxGeometry height="40" width="100" x="515" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-16" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ウォーキングスケルトン&lt;br&gt;（HTML、CSSだけ）" vertex="1">
+                    <mxGeometry height="40" width="120" x="-230" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-21" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="-110" y="280" as="sourcePoint"/>
+                        <mxPoint x="880" y="280" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="BHypA2_wgnHkL2eOGOR4-22" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="-110" y="350" as="sourcePoint"/>
+                        <mxPoint x="880" y="340" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="SLe4AXBcMJqKhksqvKoc-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="掃除する" vertex="1">
+                    <mxGeometry height="40" width="100" x="635" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="SLe4AXBcMJqKhksqvKoc-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="アルバイト" vertex="1">
+                    <mxGeometry height="30" width="50" x="695" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="SLe4AXBcMJqKhksqvKoc-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="職員" vertex="1">
+                    <mxGeometry height="30" width="50" x="635" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="SLe4AXBcMJqKhksqvKoc-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="掃除したい部屋を決める" vertex="1">
+                    <mxGeometry height="40" width="100" x="635" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="SLe4AXBcMJqKhksqvKoc-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="掃除したい部屋にチェックをつける" vertex="1">
+                    <mxGeometry height="40" width="100" x="635" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="SLe4AXBcMJqKhksqvKoc-7" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;ホテルシステム&lt;/h1&gt;" vertex="1">
+                    <mxGeometry height="40" width="265" x="30" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="掃除する" vertex="1">
+                    <mxGeometry height="40" width="100" x="745" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="掃除終了手続きをする" vertex="1">
+                    <mxGeometry height="40" width="100" x="855" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="宿泊者の登録する" vertex="1">
+                    <mxGeometry height="40" width="100" x="40" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="チェックイン" vertex="1">
+                    <mxGeometry height="40" width="100" x="40" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="職員" vertex="1">
+                    <mxGeometry height="30" width="50" x="80" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="掃除が終わったらチェックを外す" vertex="1">
+                    <mxGeometry height="40" width="100" x="855" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="職員用の登録ページを開く" vertex="1">
+                    <mxGeometry height="40" width="100" x="50" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2wK-Y2soIpDafdlQOZJ-19" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="チェックイン機能&lt;br&gt;（Javascript、ローカルストレージ）" vertex="1">
+                    <mxGeometry height="40" width="120" x="-230" y="300" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
